@@ -1,0 +1,4 @@
+{ "name": "benchverse-web", "version": "1.0.0", "private": true, "description": "BenchVerse – Transfer Pricing Documentation (static web app)",
+  "scripts": { "build": "node build.js", "serve": "node build.js && npx http-server docs -p 8080" },
+  "dependencies": { "docx": "^9.0.0", "exceljs": "^4.4.0", "hyperformula": "2.7.1", "mammoth": "^1.8.0", "papaparse": "^5.4.1", "pdfjs-dist": "3.11.174" },
+  "devDependencies": { "esbuild": "^0.24.0" } }
